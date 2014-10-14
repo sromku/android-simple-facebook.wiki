@@ -1,5 +1,5 @@
-* Setup
-* Get actions
-  * Get profile
-  * Get albums
+* [Setup project](Setup-project)
+* [Configuration](Configuration)
 
+* Samples
+  * [Setup sample app](Sample-App)
