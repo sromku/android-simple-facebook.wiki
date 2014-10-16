@@ -2,7 +2,7 @@
 	- [Setup project](Setup-project)
 	- [Configuration](Configuration)
 
-* **Login/Logout** :point_left:
+* **Login/Logout** :small_red_triangle_down:
 	- [**Login**](Login) :point_left:
 	- [Logout](Logout)
 
