@@ -5,7 +5,7 @@
 	- Set Class name: `MainActivity`
 	- Set key hash. To generate one, you can use keytool or use `Utils.getHashKey(context)` method in the library.
 
-	<img src="https://raw.githubusercontent.com/sromku/android-simple-facebook/master/Refs/sample-app-dashboard.png" width="800"/>
+	<img src="https://github.com/sromku/android-simple-facebook/wiki/images/sample-app-dashboard.png" width="800"/>
 
 2. Import the sample app project to Eclipse (or Android Studio). If something goes wrong, follow these [steps](https://github.com/sromku/android-simple-facebook#setup-project) also.
 

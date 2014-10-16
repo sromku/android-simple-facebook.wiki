@@ -1,5 +1,3 @@
-### Configuration
-
 Add next lines in your `Application` or `Activity` class. 
 
 - Define and select permissions you need:
