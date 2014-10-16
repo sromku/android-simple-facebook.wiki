@@ -23,7 +23,7 @@
 	- [Get albums](Get-albums)
 	- [Get requests](Get-requests)
 	- [Get books](Get-books)
-	- [Get checkins](Get-checkins) :point_left:
+	- [**Get checkins**](Get-checkins) :point_left:
 	- [Get comments](Get-comments)
 	- [Get events](Get-events)
 	- [Get family](Get-family)
@@ -41,7 +41,7 @@
 	- [Get profile](Get-profile)
 	- [Get scores](Get-scores)
 	- [Get television](Get-television)
-	- [Get videos](#get-videos)
+	- [Get videos](Get-videos)
 
 * **Additional options**
 	- [Pagination](Pagination)

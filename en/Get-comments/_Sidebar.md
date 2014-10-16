@@ -41,7 +41,7 @@
 	- [Get profile](Get-profile)
 	- [Get scores](Get-scores)
 	- [Get television](Get-television)
-	- [Get videos](#get-videos)
+	- [Get videos](Get-videos)
 
 * **Additional options**
 	- [Pagination](Pagination)
