@@ -13,6 +13,8 @@
 	- [Publish photo](Publish-photo)
 	- [Publish video](Publish-video)
 	- [Publish score](Publish-score)
+	- [Publish comment](Publish-comment)
+	- [Publish like](Publish-like)
 
 * **Requests/Invite**
 	- [Send request/invite](Send-request)
@@ -20,11 +22,10 @@
 
 * **Get**
 	- [Get accounts](Get-accounts)
-	- [Get albums](Get-albums)
+	- [Get album/s](Get-albums)
 	- [Get requests](Get-requests)
 	- [Get books](Get-books)
-	- [Get checkins](Get-checkins)
-	- [Get comments](Get-comments)
+	- [Get comment/s](Get-comments)
 	- [Get events](Get-events)
 	- [Get family](Get-family)
 	- [Get friends](Get-friends)
@@ -41,7 +42,7 @@
 	- [Get profile](Get-profile)
 	- [Get scores](Get-scores)
 	- [Get television](Get-television)
-	- [Get videos](#get-videos)
+	- [Get videos](Get-videos)
 
 * **Additional options**
 	- [Pagination](Pagination)

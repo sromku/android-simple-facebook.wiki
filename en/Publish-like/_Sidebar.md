@@ -6,25 +6,26 @@
 	- [Login](Login)
 	- [Logout](Logout)
 
-* **Publish**
+* **Publish** :small_red_triangle_down:
 	- [Publish feed](Publish-feed)
 	- [Publish story](Publish-story)
 	- [Publish album](Publish-album)
 	- [Publish photo](Publish-photo)
 	- [Publish video](Publish-video)
 	- [Publish score](Publish-score)
+    - [Publish comment](Publish-comment)
+    - [**Publish like**](Publish-like) :point_left:
 
 * **Requests/Invite**
 	- [Send request/invite](Send-request)
 	- [Delete request/invite](Delete-request)
 
-* **Get** :small_red_triangle_down:
+* **Get**
 	- [Get accounts](Get-accounts)
-	- [Get albums](Get-albums)
+	- [Get album/s](Get-albums)
 	- [Get requests](Get-requests)
 	- [Get books](Get-books)
-	- [**Get checkins**](Get-checkins) :point_left:
-	- [Get comments](Get-comments)
+	- [Get comment/s](Get-comments)
 	- [Get events](Get-events)
 	- [Get family](Get-family)
 	- [Get friends](Get-friends)
