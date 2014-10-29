@@ -25,7 +25,7 @@ You will find the example with this button in sample app. (Misc section)
 
 This is what I got:
 <p align="center">
-  <img src="https://github.com/sromku/android-simple-facebook/wiki/images/like_view.png.png" alt="LikeView"/>
+  <img src="https://github.com/sromku/android-simple-facebook/wiki/images/like_view.png" alt="LikeView"/>
 </p>
 
 #### Reference ####
