@@ -55,4 +55,5 @@
 	- [Debug](Debug)
 
 * **Samples**
-  - [Setup sample app](Sample-App)
+	- [Setup sample app](Sample-App)
+	- [LikeView](LikeView)

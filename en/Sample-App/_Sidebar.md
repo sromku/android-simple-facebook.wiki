@@ -55,4 +55,5 @@
 	- [Debug](Debug)
 
 * **Samples** :small_red_triangle_down:
-  - [**Setup sample app**](Sample-App) :point_left:
+	- [**Setup sample app**](Sample-App) :point_left:
+	- [LikeView](LikeView)

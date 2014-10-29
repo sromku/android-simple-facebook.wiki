@@ -55,4 +55,5 @@
 	- [**Debug**](Debug) :point_left:
 
 * **Samples**
-  - [Setup sample app](Sample-App)
+	- [Setup sample app](Sample-App)
+	- [LikeView](LikeView)
