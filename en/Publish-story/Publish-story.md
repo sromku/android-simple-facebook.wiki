@@ -1,3 +1,7 @@
+**This doc is about to be udated till `Dec 1st`. All described below is great, but code supports much greater stuff (like dialog). Be updated.**
+
+---
+
 It is possible to create and share open graph stories. Story consists of two main parts:
 - `StoryObject` - The object that you want to appear on the wall.
 - `StoryAction` - The action that relates to the object.

@@ -1,3 +1,5 @@
+#### Get all albums
+
 Initialize callback listener:
 ``` java
 OnAlbumsListener onAlbumsListener = new OnAlbumsListener() {			
@@ -24,4 +26,10 @@ Get album of next entities by passing entity id:
 ``` java
 String entityId = ...;
 mSimpleFacebook.getAlbums(entityId, onAlbumsListener);
+```
+
+#### Get one album
+
+``` java
+mSimpleFacebook.getAlbum(albumId, onAlbumListener);
 ```

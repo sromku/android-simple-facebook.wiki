@@ -10,7 +10,7 @@
 5. Add to your `string.xml` your app_id:
 
 	``` xml
-	<string name="app_id">625994234086470</string>
+	<string name="app_id">728615400528729</string>
 	```
 
 6. Update the `manifest.xml` of your application and add next lines:
@@ -27,3 +27,15 @@
         android:name="com.facebook.sdk.ApplicationId"
         android:value="@string/app_id" />
 	```
+
+
+	If you are going to use publishing actions with dialog then add to you manifest this:
+
+	``` xml
+	<provider
+            android:name="com.facebook.NativeAppCallContentProvider"
+            android:authorities="com.facebook.app.NativeAppCallContentProvider728615400528729"
+            android:exported="true" />
+	```
+	You can see that the name of `authorities` is: `com.facebook.app.NativeAppCallContentProvider<app_id>`<br>
+	**Replace** `<app_id>` with you application id.

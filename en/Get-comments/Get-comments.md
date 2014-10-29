@@ -1,3 +1,5 @@
+#### Get all comments
+
 Initialize callback listener:
 ``` java
 OnCommentsListener onCommentsListener = new OnCommentsListener() {			
@@ -23,4 +25,10 @@ Get comments of next entities by passing entity id:
 ``` java
 String entityId = ...;
 mSimpleFacebook.getComments(entityId, onCommentsListener);
+```
+
+#### Get one comment
+
+``` java
+mSimpleFacebook.getComment(commentId, onCommentsListener);
 ```

@@ -1,3 +1,4 @@
+### Without dialog
 You can publish (upload) photo to default album or to any other album you have. <br>
 `Photo` can be created from:<br>
 - `Bitmap`
@@ -44,3 +45,45 @@ String albumId = ...;
 // publish photo to album
 mSimpleFacebook.publish(photo, albumId, onPublishListener);
 ```
+
+### With dialog
+You can publish photo or up to 6 photos with dialog.
+
+#### Important things:
+* You can do it without login :sparkles:
+* You can do it without permissions :sparkles:
+* Currenly only **Bitmap** is supported
+* `setName()` and `setPrivacy()` doesn't matter here, since it can be configured from dialog only
+* You should verify that you have in you manifest `<provider>`. Read [setup project](Setup-project).
+
+#### Publish one photo
+
+Build photo for publishing:
+``` java
+// This is the image you want to upload
+Bitmap bitmap = ...
+
+// create Photo instance and add some properties
+Photo photo = new Photo.Builder()
+	.setImage(bitmap)
+	.setPlace("110619208966868")
+	.build();
+```
+
+Publish photo with dialog:
+``` java
+mSimpleFacebook.publish(photo, true, onPublishListener);
+```
+
+#### Publish up to 6 photos
+
+Build photos for publishing:
+``` java
+List<Photo> photos = ...
+```
+
+Publish photos with dialog:
+``` java
+mSimpleFacebook.publish(photos, onPublishListener);
+```
+

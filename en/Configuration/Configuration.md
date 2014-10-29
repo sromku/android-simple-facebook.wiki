@@ -1,3 +1,4 @@
+### Permissions and configuration
 Add next lines in your `Application` or `Activity` class. 
 
 - Define and select permissions you need:
@@ -48,3 +49,5 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 	super.onActivityResult(requestCode, resultCode, data);
 } 
 ```
+
+### You are ready to go with all features :)
