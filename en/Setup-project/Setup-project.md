@@ -6,7 +6,7 @@
 
 	``` Gradle
 	dependencies {
-	    compile 'com.sromku:simple-fb:4.0.0'
+	    compile 'com.sromku:simple-fb:4.0.1'
 	}
 	```
 
