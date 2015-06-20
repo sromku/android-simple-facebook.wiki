@@ -7,14 +7,23 @@ Initialize callback listener:
 OnNewPermissionsListener onNewPermissionsListener = new OnNewPermissionsListener() {
 
 	@Override
-	public void onSuccess(String accessToken) {
+	public void onSuccess(String accessToken, List<Permission> acceptedPermissions, List<Permission> declinedPermissions) {
 		// updated access token 
 	}
 
 	@Override
-	public void onNotAcceptingPermissions(Permission.Type type) {
-		// user didn't accept READ or WRITE permission
-		Log.w(TAG, String.format("You didn't accept %s permissions", type.name()));
+	public void onCancel() {
+		// user canceled the dialog
+	}
+
+	@Override
+	public void onFail(String reason) {
+		// failed
+	}
+
+	@Override
+	public void onException(Throwable throwable) {
+		// exception from facebook
 	}
 	
 }
@@ -31,8 +40,7 @@ Permission[] permissions = new Permission[] {
 
 Ask for new permissions:
 ``` java
-boolean showPublish = true;
-mSimpleFacebook.requestNewPermissions(permissions, showPublish, onNewPermissionsListener);
+mSimpleFacebook.requestNewPermissions(permissions, onNewPermissionsListener);
 ```
 
-> `showPublish` flag - This flag is relevant only in cases when new permissions include PUBLISH permission. Then you can decide if you want the dialog of requesting publish permission to appear <b>right away</b> or <b>later</b>, at first time of real publish action.
+> If permissions array include both READ and PUBLISH permissions, then it will behave based on the `AllAtOnce` flag that you defined in configuration. If you decided to request for all permissions at once, then this method will behave the same. 
