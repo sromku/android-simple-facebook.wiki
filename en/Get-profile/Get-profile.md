@@ -32,12 +32,12 @@ By using this option, you define the properties you need, and you will get only 
 Prepare the properties that you need:
 ``` java
 Profile.Properties properties = new Profile.Properties.Builder()
-	.add(Properties.ID)
-	.add(Properties.FIRST_NAME)
-	.add(Properties.COVER)
-	.add(Properties.WORK)
-	.add(Properties.EDUCATION)
-	.add(Properties.PICTURE)
+	.add(Profile.Properties.ID)
+	.add(Profile.Properties.FIRST_NAME)
+	.add(Profile.Properties.COVER)
+	.add(Profile.Properties.WORK)
+	.add(Profile.Properties.EDUCATION)
+	.add(Profile.Properties.PICTURE)
 	.build();
 ``` 
 

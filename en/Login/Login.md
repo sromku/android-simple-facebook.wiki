@@ -1,22 +1,28 @@
 Initialize callback listener:
 ``` java
 OnLoginListener onLoginListener = new OnLoginListener() {
+
 	@Override
-	public void onLogin() {
+	public void onLogin(String accessToken, List<Permission> acceptedPermissions, List<Permission> declinedPermissions) {
 		// change the state of the button or do whatever you want
 		Log.i(TAG, "Logged in");
 	}
 	
 	@Override
-	public void onNotAcceptingPermissions(Permission.Type type) {
-		// user didn't accept READ or WRITE permission
-		Log.w(TAG, String.format("You didn't accept %s permissions", type.name()));
+	public void onCancel() {
+		// user canceled the dialog
 	}
 
-	/* 
-	 * You can override other methods here: 
-	 * onThinking(), onFail(String reason), onException(Throwable throwable)
-	 */	
+	@Override
+	public void onFail(String reason) {
+		// failed to login
+	}
+
+	@Override
+	public void onException(Throwable throwable) {
+		// exception from facebook
+	}
+
 };
 ```
 

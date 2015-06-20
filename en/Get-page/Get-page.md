@@ -29,9 +29,9 @@ By using this option, you define the properties you need, and you will get only 
 Prepare the properties that you need:
 ``` java
 Page.Properties properties = new Page.Properties.Builder()
-	.add(Properties.ID)
-	.add(Properties.NAME)
-	.add(Properties.LINK)
+	.add(Page.Properties.ID)
+	.add(Page.Properties.NAME)
+	.add(Page.Properties.LINK)
 	.build();
 ``` 
 
