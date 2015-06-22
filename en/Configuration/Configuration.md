@@ -14,7 +14,7 @@ Add next lines in your `Application` or `Activity` class.
 - Build and define the configuration by putting `app_id`, `namespace` and `permissions`:
 
 	``` java
-	SimpleFacebookConfiguration configuration = new SimpleFacebookConfiguration.Builder()
+	SimpleFacebookConfiguration.Builder configuration = new SimpleFacebookConfiguration.Builder()
 		.setAppId("625994234086470")
 		.setNamespace("sromkuapp")
 		.setPermissions(permissions)
