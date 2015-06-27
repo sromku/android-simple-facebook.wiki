@@ -53,6 +53,7 @@
 	- [Get granted persmissions](Get-granted-persmissions)
 	- [Misc](Misc)
 	- [Debug](Debug)
+	- [Connect Smart Device](Connect-smart-device)
 
 * **Samples**
 	- [Setup sample app](Sample-App)
