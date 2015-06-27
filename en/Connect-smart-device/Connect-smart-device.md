@@ -32,7 +32,7 @@ The doc: https://developers.facebook.com/docs/facebook-login/for-devices
 
 3. Now, user should take the `userCode` from previous step and put manually in https://www.facebook.com/device
 
-4. Poll periodicly with intervals of min 5 seconds to get **Access Token**.
+4. Poll periodically with intervals of min 5 seconds to get **Access Token**.
 
 	Use `authorizationCode` from step (2)
 
@@ -55,7 +55,7 @@ The doc: https://developers.facebook.com/docs/facebook-login/for-devices
 #### Error messages that can be retrieved from polling
 Error message | Description
 --------------|------------
-authorization_pending | User has not yet authorized your application. Continue polling at the rate specified in the reponse (device)
+authorization_pending | User has not yet authorized your application. Continue polling at the rate specified in the response (device)
 authorization_declined | User has declined to authorize your application. Your device should stop polling, cancel out of the Login flow and send the user back to the initial screen.
 slow_down | Your device is polling too frequently. Slow down the polling to the interval specified in the first API call.
 code_expired | The device code has expired. Cancel the Device Login flow and send the user back to the initial screen.
