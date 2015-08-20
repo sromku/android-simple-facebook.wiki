@@ -3,11 +3,11 @@ To use `LikeView` all you need to do is:
 #### 1. Add this to your layout. Like this:
 
 ``` xml
-<com.facebook.widget.LikeView
+<com.facebook.share.widget.LikeView
     android:id="@+id/like_view"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content" >
-</com.facebook.widget.LikeView>
+</com.facebook.share.widget.LikeView>
 ```
 
 #### 2. Set in your activity or fragment (just as any other view)
