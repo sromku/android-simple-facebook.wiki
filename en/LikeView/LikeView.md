@@ -10,7 +10,7 @@ To use `LikeView` all you need to do is:
 </com.facebook.share.widget.LikeView>
 ```
 
-#### 2. Set in your activity or fragment (just as any other view)
+#### 2. Set in your activity or fragment (just as any other view). Make sure to call FacebookSdk.sdkInitialize() first.
 
 ``` java
 mLikeView = (LikeView) findViewById(R.id.like_view);
