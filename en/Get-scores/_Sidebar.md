@@ -41,6 +41,7 @@
 	- [Get posts](Get-posts)
 	- [Get profile](Get-profile)
 	- [**Get scores**](Get-scores) :point_left:
+	- [Get tagged places](Get-tagged-places)
 	- [Get television](Get-television)
 	- [Get videos](Get-videos)
 
