@@ -2,6 +2,14 @@
 
 1. Add dependency (jCenter): 
 
+	``` Gradle
+	allprojects {
+	    repositories {
+            jcenter()
+        }
+    }
+	```
+
 	Easily reference the library in your Android projects using this dependency in your module's `build.gradle` file:
 
 	``` Gradle
