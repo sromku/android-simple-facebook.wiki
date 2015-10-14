@@ -14,7 +14,7 @@
 
 	``` Gradle
 	dependencies {
-	    compile 'com.sromku:simple-fb:4.1.0'
+	    compile 'com.sromku:simple-fb:4.1.1'
 	}
 	```
 
