@@ -47,7 +47,7 @@
             android:authorities="com.facebook.app.FacebookContentProvider728615400528729"
             android:exported="true" />
 	```
-	You can see that the name of `authorities` is: `com.facebook.app.FacebookContentProvider728615400528729<app_id>`<br>
+	You can see that the name of `authorities` is: `com.facebook.app.FacebookContentProvider<app_id>`<br>
 	**Replace** `<app_id>` with you application id.
 
 
